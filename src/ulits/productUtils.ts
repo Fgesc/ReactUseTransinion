@@ -1,11 +1,7 @@
-import { type Product } from './types';
+import { type Product } from '../components/types/product';
 
 export function generateProducts(): Product[] {
-  const products = [];
-  for (let i = 0; i < 10000; i++) {
-    products.push({ name: `Product ${i + 1}`, id: i + 1 });
-  }
-  return products;
+  return Array.from({ length: 10000 }, (_, i) => ({ name: `Product ${i + 1}`, id: i + 1 }));
 }
 
 export function filterProducts(filterTerm: string, dummyProducts: Product[]) {

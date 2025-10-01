@@ -1,6 +1,6 @@
 import { useState, type ChangeEvent, memo, useMemo, useTransition } from 'react';
-import { generateProducts, filterProducts } from './utils.ts';
-import { ProductList } from './ProductList';
+import { generateProducts, filterProducts } from '../../ulits/productUtils.ts';
+import { ProductList } from '../ProductList/ProductList.tsx';
 import './App.css';
 
 export const App = memo(() => {
